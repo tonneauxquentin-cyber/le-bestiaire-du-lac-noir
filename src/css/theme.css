@@ -1,0 +1,13 @@
+@theme {
+    --color-abysse: #050b0a;
+    --color-lac: #0d1f1c;
+    --color-marais: #1f4a42;
+    --color-algue: #6f9a5f;
+    --color-papier: #e8dcb8;
+    --color-encre: #2a1c10;
+    --color-sang: #a31d1d;
+    --color-ocre: #d9a441;
+    --font-title: "Creepster", cursive;
+    --font-display: "Bebas Neue", sans-serif;
+    --font-type: "Special Elite", monospace;
+}
