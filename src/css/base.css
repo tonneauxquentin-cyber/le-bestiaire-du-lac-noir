@@ -1,0 +1,11 @@
+@layer base {
+    body {
+        @apply min-h-screen font-type text-lg text-papier bg-fixed;
+        background-image: radial-gradient(
+            ellipse at 50% -10%,
+            var(--color-marais) 0%,
+            var(--color-lac) 45%,
+            var(--color-abysse) 100%
+        );
+    }
+}
