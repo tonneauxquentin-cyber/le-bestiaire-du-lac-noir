@@ -8,4 +8,33 @@
             var(--color-abysse) 100%
         );
     }
+    /* Grain de pellicule */
+    body::before {
+        @apply content-[''] fixed inset-0 z-50 pointer-events-none opacity-[0.22] mix-blend-screen;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 -.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");
+
+        @media (prefers-reduced-motion: no-preference) {
+            animation: flicker 5s ease-in-out infinite;
+        }
+    }
+
+    @keyframes flicker {
+        0%,
+        100% {
+            opacity: 0.22;
+        }
+        50% {
+            opacity: 0.3;
+        }
+    }
+
+    /* Vignettage de l'écran de cinéma */
+    body::after {
+        @apply content-[''] fixed inset-0 z-[51] pointer-events-none;
+        background-image: radial-gradient(
+            ellipse at center,
+            transparent 55%,
+            rgba(0, 0, 0, 0.65) 100%
+        );
+    }
 }
